@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NestFind Realty — Find Your Dream Home</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="nestfind-style.css">
+</head>
+<body>
+
+<!-- POPUP -->
+<div class="popup-overlay" id="popup">
+  <div class="popup-box">
+    <div class="popup-icon">⚠️</div>
+    <h2>THIS IS AN EXAMPLE WEBSITE</h2>
+    <p>ALL INFORMATION ON THIS SITE IS NOT REAL.<br>This is a demo/portfolio project only.</p>
+    <button class="popup-btn" onclick="closePopup()">Got It!</button>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-logo">Nest<span>Find</span></div>
+  <div class="hamburger" id="hamburger">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#listings">Properties</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#agent">Agent</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#contact" class="nav-btn">Get Free Consultation</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">🏠 Delhi NCR's Most Trusted Realty</div>
+    <h1 class="hero-heading">Find Your<br><span>Dream Home</span></h1>
+    <p class="hero-desc">Premium residential and commercial properties across Delhi NCR. Transparent deals, expert guidance, zero hidden charges.</p>
+    <div class="search-box">
+      <div class="search-field">
+        <label>Location</label>
+        <select>
+          <option>Delhi NCR</option>
+          <option>Noida</option>
+          <option>Gurgaon</option>
+          <option>Faridabad</option>
+        </select>
+      </div>
+      <div class="search-divider"></div>
+      <div class="search-field">
+        <label>Property Type</label>
+        <select>
+          <option>All Types</option>
+          <option>Apartment</option>
+          <option>Villa</option>
+          <option>Plot</option>
+          <option>Commercial</option>
+        </select>
+      </div>
+      <div class="search-divider"></div>
+      <div class="search-field">
+        <label>Budget</label>
+        <select>
+          <option>Any Budget</option>
+          <option>Under ₹30L</option>
+          <option>₹30L – ₹60L</option>
+          <option>₹60L – ₹1Cr</option>
+          <option>Above ₹1Cr</option>
+        </select>
+      </div>
+      <button class="search-btn">Search →</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">2,400<span>+</span></div>
+        <div class="stat-label">Properties Listed</div>
+      </div>
+      <div class="stat-dot"></div>
+      <div class="stat">
+        <div class="stat-num">1,800<span>+</span></div>
+        <div class="stat-label">Happy Families</div>
+      </div>
+      <div class="stat-dot"></div>
+      <div class="stat">
+        <div class="stat-num">12<span>+</span></div>
+        <div class="stat-label">Years of Trust</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LISTINGS -->
+<section id="listings">
+  <div class="section-label">FEATURED PROPERTIES</div>
+  <h2 class="section-heading">Hand-Picked <span>Listings</span></h2>
+  <p class="section-sub">Every property is personally verified by our team. No fakes, no spam — just real homes.</p>
+  <div class="listings-grid">
+
+    <div class="property-card">
+      <div class="property-img" style="background: linear-gradient(135deg, #c9a96e, #a07040);">
+        <div class="property-badge">For Sale</div>
+        <div class="property-price">₹85 Lakhs</div>
+        <div class="property-emoji">🏢</div>
+      </div>
+      <div class="property-info">
+        <h3>Spacious 3BHK Apartment</h3>
+        <p class="property-loc">📍 Dwarka Sector 12, Delhi</p>
+        <div class="property-meta">
+          <span>🛏 3 BHK</span>
+          <span>🚿 2 Bath</span>
+          <span>📐 1450 sq.ft</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="property-card featured-card">
+      <div class="property-img" style="background: linear-gradient(135deg, #4a7c6e, #2d5a4e);">
+        <div class="property-badge hot">Hot Deal</div>
+        <div class="property-price">₹1.2 Cr</div>
+        <div class="property-emoji">🏡</div>
+      </div>
+      <div class="property-info">
+        <h3>Luxury Villa with Garden</h3>
+        <p class="property-loc">📍 Sector 50, Noida</p>
+        <div class="property-meta">
+          <span>🛏 4 BHK</span>
+          <span>🚿 3 Bath</span>
+          <span>📐 2800 sq.ft</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <div class="property-img" style="background: linear-gradient(135deg, #6e7ca9, #4a5a80);">
+        <div class="property-badge rent">For Rent</div>
+        <div class="property-price">₹22K/mo</div>
+        <div class="property-emoji">🏠</div>
+      </div>
+      <div class="property-info">
+        <h3>Modern 2BHK Flat</h3>
+        <p class="property-loc">📍 Vasant Kunj, Delhi</p>
+        <div class="property-meta">
+          <span>🛏 2 BHK</span>
+          <span>🚿 2 Bath</span>
+          <span>📐 980 sq.ft</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <div class="property-img" style="background: linear-gradient(135deg, #a96e6e, #804a4a);">
+        <div class="property-badge">For Sale</div>
+        <div class="property-price">₹45 Lakhs</div>
+        <div class="property-emoji">🏗️</div>
+      </div>
+      <div class="property-info">
+        <h3>Residential Plot 200 sq.yd</h3>
+        <p class="property-loc">📍 Faridabad Sector 88</p>
+        <div class="property-meta">
+          <span>📐 200 sq.yd</span>
+          <span>🏗️ Plot</span>
+          <span>✅ RERA Approved</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <div class="property-img" style="background: linear-gradient(135deg, #6e9a6e, #4a704a);">
+        <div class="property-badge">For Sale</div>
+        <div class="property-price">₹62 Lakhs</div>
+        <div class="property-emoji">🏘️</div>
+      </div>
+      <div class="property-info">
+        <h3>Premium 2BHK Builder Floor</h3>
+        <p class="property-loc">📍 Rohini Sector 24, Delhi</p>
+        <div class="property-meta">
+          <span>🛏 2 BHK</span>
+          <span>🚿 2 Bath</span>
+          <span>📐 1100 sq.ft</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <div class="property-img" style="background: linear-gradient(135deg, #9a8a5e, #70603a);">
+        <div class="property-badge rent">For Rent</div>
+        <div class="property-price">₹55K/mo</div>
+        <div class="property-emoji">🏢</div>
+      </div>
+      <div class="property-info">
+        <h3>Commercial Office Space</h3>
+        <p class="property-loc">📍 Connaught Place, Delhi</p>
+        <div class="property-meta">
+          <span>💼 Commercial</span>
+          <span>📐 800 sq.ft</span>
+          <span>🅿️ Parking</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div style="text-align:center; margin-top: 48px;">
+    <a href="#contact" class="btn-outline">View All Properties →</a>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="why-inner">
+    <div class="why-left">
+      <div class="section-label" style="text-align:left;">WHY NESTFIND</div>
+      <h2 class="section-heading" style="text-align:left;">We Make Buying<br><span>Simple & Safe</span></h2>
+      <p class="section-sub" style="text-align:left; max-width:420px;">Real estate is the biggest purchase of your life. We make sure you get it right — every time.</p>
+      <div class="why-features">
+        <div class="feature">
+          <div class="feature-icon">✅</div>
+          <div>
+            <h4>100% Verified Properties</h4>
+            <p>Every listing is physically inspected and legally verified before it goes live.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">💰</div>
+          <div>
+            <h4>Zero Hidden Charges</h4>
+            <p>What you see is what you pay. No surprise fees, no last-minute costs.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">⚡</div>
+          <div>
+            <h4>Fast Documentation</h4>
+            <p>Our legal team handles all paperwork — registry, loan, NOC — end to end.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🤝</div>
+          <div>
+            <h4>Post-Sale Support</h4>
+            <p>We stay with you even after the deal — society registration, utilities, everything.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="why-right">
+      <div class="trust-card">
+        <div class="trust-num">₹480 Cr+</div>
+        <div class="trust-label">Properties Sold</div>
+      </div>
+      <div class="trust-card">
+        <div class="trust-num">4.9 ★</div>
+        <div class="trust-label">Google Rating</div>
+      </div>
+      <div class="trust-card">
+        <div class="trust-num">12 Yrs</div>
+        <div class="trust-label">In Business</div>
+      </div>
+      <div class="trust-card">
+        <div class="trust-num">RERA</div>
+        <div class="trust-label">Registered Agent</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AGENT -->
+<section id="agent">
+  <div class="agent-container">
+    <div class="agent-avatar">👨‍💼</div>
+    <div class="agent-info">
+      <div class="section-label" style="text-align:left;">YOUR TRUSTED AGENT</div>
+      <h2 class="agent-name">Rajesh Verma</h2>
+      <p class="agent-title">Senior Property Consultant — 12 Years Experience</p>
+      <p class="agent-desc">Rajesh has helped over 1,800 families find their dream homes across Delhi NCR. His motto is simple — your trust is worth more than any commission.</p>
+      <div class="agent-badges">
+        <span class="badge">✓ RERA Certified</span>
+        <span class="badge">✓ 1800+ Deals Closed</span>
+        <span class="badge">✓ Free Consultation</span>
+      </div>
+      <a href="#contact" class="btn-primary" style="margin-top: 28px; display: inline-block;">Talk to Rajesh →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-label">GET IN TOUCH</div>
+  <h2 class="section-heading">Book a Free <span>Site Visit</span></h2>
+  <p class="section-sub">No pressure, no obligation. Just come see the property and decide for yourself.</p>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <div class="contact-icon">📍</div>
+      <h4>Office</h4>
+      <p>123 Example Street, City, State</p>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon">📞</div>
+      <h4>Phone</h4>
+      <p>+91 00000 00000 (Example)</p>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon">✉️</div>
+      <h4>Email</h4>
+      <p>info@nestfind.in (Example)</p>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon">🕐</div>
+      <h4>Hours</h4>
+      <p>Mon–Sun: 9am – 8pm</p>
+    </div>
+  </div>
+  <div class="contact-btns">
+    <a href="#" class="btn-primary">📞 Call Now</a>
+    <a href="#" class="btn-whatsapp">💬 WhatsApp Us</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 NestFind Realty. Example website — all info is fictional. | Built by <a href="https://arjoonarora.github.io/portfolio" target="_blank">Arjoon Arora</a></p>
+</footer>
+
+<script src="nestfind-script.js"></script>
+</body>
+</html>
